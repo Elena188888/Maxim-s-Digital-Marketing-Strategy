@@ -1,23 +1,20 @@
-# Maxim’s Cakes · Digital Marketing
+# Maxim’s Cakes: Digital Marketing Audit
 
-An interactive HTML presentation analysing Maxim’s Cakes’ digital marketing: brand overview, website, social media, online sentiment, competitor analysis and recommendations.
+MKTG3524 group presentation. An interactive slide deck that reviews Maxim’s Cakes’ website, social media and online sentiment, benchmarks competitors, and sets out our recommendations.
 
-## View online
+## Viewing the deck
 
-Once GitHub Pages is enabled, the presentation is available at:
+Open this repository’s GitHub Pages link, or download `index.html` and open it in Chrome, Edge or Safari. All images, videos and fonts are embedded in that one file, so it also works offline.
 
-`https://<your-username>.github.io/maxims-cakes-digital-marketing/`
-
-## Controls
-
-| Key | Action |
+| Action | Keys |
 | --- | --- |
-| ← → / Space | Previous / next slide |
-| F | Fullscreen |
-| G | Slide overview |
-| Esc | Close overlays |
+| Next slide or step | → ↓ Space, or click the slide |
+| Previous slide | ← ↑ |
+| Slide overview | G |
+| Fullscreen | F |
+| First / last slide | Home / End |
+| Close a pop-up | Esc |
 
-## Files
+## Fonts
 
-- `index.html` – the complete presentation (all fonts, images and videos are embedded, no other files needed)
-- `.nojekyll` – tells GitHub Pages to serve the file as-is
+DM Sans and Playfair Display are embedded under the SIL Open Font License 1.1.
